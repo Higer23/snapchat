@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "timezone": "Europe/Berlin",
-  "created_at_utc": "2026-12-01T23:50:09Z",
+  "created_at_utc": "2026-12-03T04:59:00Z",
   "purpose": "Daily GitHub Actions heartbeat; one commit per Berlin calendar day."
 }
