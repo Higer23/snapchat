@@ -1,5 +1,5 @@
 EUR/TRY referans kuru
-Son güncelleme: 20.12.2026 Pazar 19:34 TR | 16:34 UTC
+Son güncelleme: 20.12.2026 Pazar 23:56 TR | 20:56 UTC
 Güncel kur: 1 EUR = 55.0372 TRY
 Trend: 🟡 DEĞİŞMEDİ
 Kur tarihi: 2026-12-18
@@ -9,6 +9,7 @@ Satır limiti: 10000. Aşılınca en eski 🟡 (değişmeyen) kayıt silinir. Fi
 Lejant: 🟢 arttı | 🔴 azaldı | 🟡 değişmedi | 🆕 ilk kayıt
 
 History (newest first):
+[20.12.2026 Pazar 23:56 TR | 20:56 UTC] 🟡 1 EUR = 55.0372 TRY | DEĞİŞMEDİ | önceki 55.0372 | kur tarihi 2026-12-18
 [20.12.2026 Pazar 19:34 TR | 16:34 UTC] 🟡 1 EUR = 55.0372 TRY | DEĞİŞMEDİ | önceki 55.0372 | kur tarihi 2026-12-18
 [20.12.2026 Pazar 14:26 TR | 11:26 UTC] 🟡 1 EUR = 55.0372 TRY | DEĞİŞMEDİ | önceki 55.0372 | kur tarihi 2026-12-18
 [20.12.2026 Pazar 05:58 TR | 02:58 UTC] 🟡 1 EUR = 55.0372 TRY | DEĞİŞMEDİ | önceki 55.0372 | kur tarihi 2026-12-18
